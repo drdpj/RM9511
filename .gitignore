@@ -1,0 +1,6 @@
+build/
+disks/
+local.mk
+local.env
+__pycache__/
+*.pyc
